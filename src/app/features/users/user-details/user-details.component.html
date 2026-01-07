@@ -1,0 +1,44 @@
+<div class="detail-container">
+
+  <h2>User Details</h2>
+
+  <div class="card">
+
+    <div class="row">
+      <label>Name</label>
+      <span>{{ user.name }}</span>
+    </div>
+
+    <div class="row">
+      <label>Username</label>
+      <span>{{ user.username }}</span>
+    </div>
+
+    <div class="row">
+      <label>Email</label>
+      <span>{{ user.email }}</span>
+    </div>
+
+    <div class="row">
+      <label>Phone</label>
+      <span>{{ user.phone }}</span>
+    </div>
+
+    <div class="row">
+      <label>Company</label>
+      <span>{{ user.company.name }}</span>
+    </div>
+
+    <div class="row">
+      <label>Address</label>
+      <span>
+        {{ user.address.street }},
+        {{ user.address.city }}
+      </span>
+    </div>
+
+  </div>
+
+  <button class="back" (click)="back()">⬅ Back</button>
+
+</div>

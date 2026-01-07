@@ -1,0 +1,42 @@
+.detail-container {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 10px;
+}
+
+h2 {
+  margin-bottom: 20px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 3px 10px rgba(0,0,0,.1);
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+
+  label {
+    font-weight: 600;
+    color: #444;
+  }
+
+  span {
+    color: #222;
+  }
+}
+
+.back {
+  margin-top: 25px;
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: none;
+  background: #1976d2;
+  color: #fff;
+  cursor: pointer;
+}

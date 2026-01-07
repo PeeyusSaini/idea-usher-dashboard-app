@@ -1,0 +1,77 @@
+/* Background */
+.login-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: calc(100vh - 80px);
+  background: #f3f6fb;
+}
+
+/* Card */
+.login-card {
+  background: white;
+  padding: 28px 32px;
+  border-radius: 8px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+  width: 360px;
+}
+
+/* Title */
+.login-card h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Form group */
+.form-group {
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Label */
+label {
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Inputs */
+input {
+  padding: 10px;
+  border-radius: 4px;
+  border: 1px solid #bbb;
+  outline: none;
+  font-size: 14px;
+}
+
+input:focus {
+  border-color: #1e88e5;
+  box-shadow: 0 0 0 1px rgba(30,136,229,0.25);
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+  background: #1e88e5;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+button:disabled {
+  background: #9fbfe8;
+  cursor: not-allowed;
+}
+
+/* Error text */
+small,
+.error {
+  color: red;
+  font-size: 12px;
+}

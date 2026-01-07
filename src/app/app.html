@@ -1,0 +1,18 @@
+<app-loader></app-loader>
+<nav class="navbar">
+  <h3 class="logo">Idea Usher Assignment</h3>
+
+  <div class="nav-actions">
+      <button *ngIf="isLoggedIn$ | async" (click)="logout()">
+    Logout
+  </button>
+  </div>
+</nav>
+
+<main class="content">
+  <router-outlet></router-outlet>
+</main>
+
+
+
+

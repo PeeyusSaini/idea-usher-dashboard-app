@@ -1,0 +1,77 @@
+<div class="users-container">
+
+  <h2>Users</h2>
+
+  <!-- Search -->
+  <input
+    type="text"
+    class="search"
+    placeholder="Search user"
+    (input)="onSearch($event)"
+  />
+
+  <!-- Loader -->
+  <p *ngIf="loading">Loading...</p>
+
+  <!-- Error -->
+  <p *ngIf="error" class="error">{{ error }}</p>
+
+  <!-- Table -->
+  <table *ngIf="!(loading) && !error">
+    <thead>
+      <tr>
+        <th>Sr No.</th>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Company</th>
+        <th>Address</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+
+    <tbody *ngIf="(paginatedUsers$ | async)?.length as count">
+      <tr
+        *ngFor="let user of paginatedUsers$ | async; trackBy: trackById"
+      >
+        <td>{{ user.id }}</td>
+        <td>{{ user.name }}</td>
+        <td>{{ user.email }}</td>
+        <td>{{ user.company.name || '-'}}</td>
+        <td>{{ user.address.street }}, {{ user.address.city }}</td>
+        <td>
+          <button (click)="viewUser(user.id)">View</button>
+        </td>
+      </tr>
+    </tbody>
+    <tbody *ngIf="(paginatedUsers$ | async)?.length === 0">
+  <tr>
+    <td colspan="6" style="text-align:center;">
+      No Data Found
+    </td>
+  </tr>
+</tbody>
+  </table>
+
+  <!-- Pagination -->
+  <div class="pagination" *ngIf="totalPages$ | async as total">
+
+  <button (click)="changePage(currentPage - 1)" [disabled]="currentPage === 1">
+    Prev
+  </button>
+
+  <button
+    *ngFor="let p of [].constructor(total); let i = index"
+    (click)="changePage(i + 1)"
+    [class.active]="currentPage === i + 1"
+  >
+    {{ i + 1 }}
+  </button>
+
+  <button (click)="changePage(currentPage + 1)" [disabled]="currentPage === total">
+    Next
+  </button>
+
+</div>
+
+
+</div>

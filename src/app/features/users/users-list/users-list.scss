@@ -1,0 +1,71 @@
+.users-container {
+  padding: 10px 20px;
+  background: #f4f6fb;
+  min-height: calc(100vh - 80px);
+}
+
+h2 {
+  margin-bottom: 12px;
+}
+
+/* Search */
+.search {
+  padding: 8px;
+  width: 260px;
+  border-radius: 4px;
+  border: 1px solid #bbb;
+  margin-bottom: 16px;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+th {
+  background: #1e88e5;
+  color: white;
+  text-align: left;
+}
+
+/* Buttons */
+button {
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+  background: #1e88e5;
+  color: white;
+}
+
+button:hover {
+  opacity: .9;
+}
+
+/* Pagination */
+.pagination {
+  margin-top: 15px;
+}
+.pagination button {
+  margin-right: 6px;
+  padding: 6px 10px;
+}
+
+.pagination button.active {
+  background: #0d47a1;
+}
+
+
+/* Error */
+.error {
+  color: red;
+}

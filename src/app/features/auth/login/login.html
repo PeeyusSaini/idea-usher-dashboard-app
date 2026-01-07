@@ -1,0 +1,49 @@
+<div class="login-wrapper">
+  <div class="login-card">
+
+    <h2>Login</h2>
+
+    <form #loginForm="ngForm" (ngSubmit)="login()">
+
+      <div class="form-group">
+        <label>Username</label>
+        <input
+          [(ngModel)]="username"
+          name="username"
+          required
+          #userCtrl="ngModel"
+        />
+        <small *ngIf="userCtrl.invalid && userCtrl.touched">
+          Username is required
+        </small>
+      </div>
+
+      <div class="form-group">
+        <label>Password</label>
+        <input
+          [(ngModel)]="password"
+          type="password"
+          name="password"
+          required
+          #passCtrl="ngModel"
+        />
+        <small *ngIf="passCtrl.invalid && passCtrl.touched">
+          Password is required
+        </small>
+      </div>
+
+      <button
+        type="submit"
+        [disabled]="loginForm.invalid"
+      >
+        Login
+      </button>
+
+      <p *ngIf="error" class="error">
+        {{ error }}
+      </p>
+
+    </form>
+
+  </div>
+</div>
